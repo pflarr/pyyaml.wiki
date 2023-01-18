@@ -1,1 +1,1 @@
-Welcome to the pyyaml wiki
+Welcome to the pyyaml wiki!
